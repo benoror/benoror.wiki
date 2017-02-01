@@ -1,0 +1,46 @@
+- https://github.com/sindresorhus/awesome
+
+# Knowledge base (KB)
+
+- [[Agile|Agile]]
+- [General Programming](/panaxit/panax/wiki/General-Programming)
+- [Web Development](/panaxit/panax/wiki/Web-Development)
+- [[XML|XML]]
+- [[Databases|Databases]]
+  - [[MS SQLServer|MSSQL]]
+  - [[PostgreSQL|PostgreSQL]]
+- [[Version Control: Git|Git]]
+- [[Testing & Quality Assurance|Testing]]
+- [JavaScript](/panaxit/panax/wiki/JavaScript)
+	- [[JSON|JSON]]
+	- [[Node.js|Node.js]]
+		- [[Videos|Node.js-Videos]]
+		- [[Modules|Node.js-Modules]]
+			- [MSSQL](/panaxit/panax/wiki/Comparison:-Node.js---MSSQL)
+			- [XSLT](/panaxit/panax/wiki/Comparison:-Node.js---XSLT)
+			- [[APIs|Node.js-API-Frameworks]]
+			- [[node-pate|node-pate]]
+			- [Ext.Direct](/panaxit/panax/wiki/Node.js---Ext.Direct)
+		- [[io.js|io.js]]
+	- [[Client-side comparison|Client-side-comparison]]
+	    - [[ExtJS|Sencha-ExtJS]]
+	    - [[Bootstrap|Bootstrap]]
+	    - [[AngularJS 1.x|AngularJS]]
+	    	- [[UI Elements|AngularJS-UI]]
+	    	    - [[UI-Grid|ui-grid]]
+	    	    - [[angular-formly|angular-formly]]
+	    	    - [[angular-schema-form|angular-schema-form]]
+	    - [[AngularJS 2.0|AngularJS-2.0]]
+	    - [[React|React]]
+	    - [[Polymer|Polymer]]
+	- [[Webpack|Webpack]]
+- Deployment
+	- Environments & Shipping
+		- [[Docker (containers)|Docker]]
+		- [[Vagrant (vm's)|Vagrant]]
+	- Code Quality & Continuos Integration
+		- [[Jenkins CI|Jenkins-CI]]
+		- [[Travis CI|Travis-CI]]
+		- [[Hudson CI|Hudson-CI]]
+		- [[Code Climate|Code-Climate]]
+                - [[Coveralls.io|Coveralls.io]]
