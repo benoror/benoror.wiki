@@ -31,6 +31,7 @@ Git website: [git-scm.com](http://git-scm.com/)
 ## Commits
 - https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#commit
 - http://chris.beams.io/posts/git-commit/
+- https://hackernoon.com/what-makes-a-good-commit-message-995d23687ad#.w6cv0f8f6
 
 ## Workflows
 - http://pcottle.github.io/learnGitBranching/
